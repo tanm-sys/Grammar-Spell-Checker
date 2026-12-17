@@ -1,3 +1,9 @@
+![Grammar & Spell Checker · Text correction with Python and Flask](./docs/assets/readme-masthead.svg)
+
+A web interface for checking spelling and grammar using TextBlob and LanguageTool.
+
+---
+
 1. **Project Overview:**
    - Developed an Autocorrect Tool using Python, TextBlob, and LanguageTool libraries.
    - Implemented with Flask framework for web-based interaction and Jinja templates for a user-friendly interface.
